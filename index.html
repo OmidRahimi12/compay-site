@@ -1,0 +1,652 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-blue-50">
+
+  <div class="bg-white ">
+    <!-- Header -->
+
+    <header class="flex flex-col sm:flex-row justify-between items-center px-6 py-4">
+
+      <!-- left -->
+      <div class="mb-4 sm:mb-0">
+        <h1 class="text-2xl font-bold text-blue-600">CodeNest</h1>
+      </div>
+
+      <!-- right -->
+      <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-0">
+
+        <a href="#" class="text-slate-600 sm:mr-4 hover:text-blue-500">Home</a>
+
+        <!-- dropdown 1 -->
+        <div class="relative group">
+          <a href="#" class="flex items-center gap-1 px-4 py-2 text-slate-600 hover:text-blue-500">
+            Landings
+            <span class="group-hover:rotate-90 transition">></span>
+          </a>
+
+          <div class="sm:absolute static top-full left-0 bg-white shadow-lg min-w-[140px]
+        sm:invisible sm:opacity-0 sm:group-hover:visible sm:group-hover:opacity-100 transition duration-300">
+
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">HTML</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">CSS</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">JavaScript</a>
+          </div>
+        </div>
+
+        <!-- dropdown 2 -->
+        <div class="relative group">
+          <a href="#" class="flex items-center gap-1 px-4 py-2 text-slate-600 hover:text-blue-500">
+            Pages
+            <span class="group-hover:rotate-90 transition">></span>
+          </a>
+
+          <div class="sm:absolute static top-full left-0 bg-white shadow-lg min-w-[140px]
+        sm:invisible sm:opacity-0 sm:group-hover:visible sm:group-hover:opacity-100 transition duration-300">
+
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">HTML</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">CSS</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">JavaScript</a>
+          </div>
+        </div>
+
+        <!-- dropdown 3 -->
+        <div class="relative group sm:mr-8">
+          <a href="#" class="flex items-center gap-1 px-4 py-2 text-slate-600 hover:text-blue-500">
+            Documentation
+            <span class="group-hover:rotate-90 transition">></span>
+          </a>
+
+          <div class="sm:absolute static top-full left-0 bg-white shadow-lg min-w-[140px]
+        sm:invisible sm:opacity-0 sm:group-hover:visible sm:group-hover:opacity-100 transition duration-300">
+
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">HTML</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">CSS</a>
+            <a href="#" class="block px-4 py-2 hover:bg-gray-200">JavaScript</a>
+          </div>
+        </div>
+
+        <button
+          class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white mt-3 sm:mt-0 hover:translate-y-0.5 transition">
+          Buy Now
+        </button>
+
+      </div>
+    </header>
+
+
+    <!-- Main -->
+
+    <main class="grid grid-cols-1 md:grid-cols-2 bg-white w-full min-h-screen p-8 gap-8">
+
+      <!-- left -->
+      <div class="flex items-center">
+        <div class="mt-12 md:mt-24">
+          <h1 class="text-4xl md:text-5xl font-sans font-bold leading-tight">
+            Build your next project faster with CodeNest
+          </h1>
+
+          <p class="text-gray-500 mt-4 text-lg md:text-xl">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero
+            reiciendis repellat dolor id consectetur nulla similique? Enim ut
+            labore impedit fugiat ducimus omnis reiciendis perferendis.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4 mt-8">
+            <button
+              class="bg-blue-600 rounded-sm text-white hover:bg-blue-500 px-8 py-3 hover:translate-y-0.5 transition">
+              Explore Pages
+            </button>
+
+            <button
+              class="bg-blue-200 text-blue-600 rounded-sm px-7 py-3 hover:bg-blue-100 hover:translate-y-0.5 transition">
+              Documentation
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- right -->
+      <div class="hidden md:flex w-full h-full">
+        <div class="w-full h-full">
+          <img src="/images/Turnkey Website - Gnosysdigital.jpg" alt="" class="w-full h-full object-cover rounded-xl">
+        </div>
+      </div>
+
+    </main>
+
+
+    <div class=" w-full bg-blue-50 min-h-screen px-8 py-20">
+      <!-- Heading -->
+      <div class="w-full h-56  flex justify-center items-center flex-col mt-10">
+        <button class="bg-blue-100 text-blue-500 rounded-3xl px-6 py-1 text-xl">12 Demos!</button>
+        <h2 class="text-4xl  mt-4 font-sans">Landing Pages</h2>
+        <p class="mt-4 text-gray-600 text-xl">After purchasing CodeNest, you will gain access to these
+          professionally
+          coded, pre-build page </p>
+        <span class="text-gray-600 text-xl">templates!</span>
+      </div>
+
+      <!-- Crats -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- column 1 -->
+        <div>
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 1 - Homepage</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Danny.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 2 - About</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/download (1).jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 3 - Contact</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/download (2).jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 4 - Services</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/download.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+        </div>
+
+        <!-- column 2 -->
+        <div>
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 5 - Products</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/establish a strong online presence wordpress, shopify, ecommerce, wix website.jpg"
+                alt="" class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 6 - Material</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Freepik Template _ Gradient login screen ui design.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 7 - Sales</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px]">
+              <img src="/web-img/Fuadi Alhusini photos, images, assets.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 8 - Work</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Login Page for Budget Management landing website Login page_.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+        </div>
+
+        <!-- column 3 -->
+        <div>
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 9 - Home</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Stunning Login Screen UI Design Ideas for Your Next Project.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 10 - Page</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/download (1).jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 11 - Workers</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Website login interface.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 12 - Jobs</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Danny.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Inner Page -->
+    <div class="w-full bg-white">
+
+      <!-- Heading -->
+      <div class="w-full h-56  flex justify-center items-center flex-col mt-10 p-8">
+        <button class="bg-blue-100 text-blue-500 rounded-3xl px-6 py-1 text-xl">19 Pages!</button>
+        <h2 class="text-4xl  mt-4 font-sans">Inner Pages</h2>
+        <p class="mt-4 text-gray-600 text-xl">CodeNest pro also includes these pre-built inner page templates to help
+          streamline the development of </p>
+        <span class="text-gray-600 text-xl">your website even further!</span>
+      </div>
+
+      <!-- Pages -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 p-8">
+
+        <!-- first-col -->
+        <div>
+
+          <!-- Company Pages -->
+          <div>
+            <div class="text-2xl">
+              Company Pages
+            </div>
+
+            <div class="bg-white shadow-lg rounded-xl p-4 w-full mt-2">
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Basic Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>About Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Pricing Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Contact Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Terms Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+            </div>
+
+            <!-- Careers Pages -->
+            <div class="text-2xl mt-6 ">
+              Careers Pages
+            </div>
+            <div class="bg-white shadow-lg rounded-xl p-4 w-full mt-2">
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Careers List</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Position Details</span>
+                <span class="text-gray-400">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Second-col -->
+        <div>
+          <div>
+            <div class="text-2xl ">
+              Company Pages
+            </div>
+            <div class="bg-white shadow-lg rounded-xl p-4 w-full mt-2">
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Basic Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>About Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Pricing Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Contact Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+            </div>
+
+          </div>
+
+          <div>
+            <div class="text-2xl mt-6 ">
+              Company Pages
+            </div>
+            <div class="bg-white shadow-lg rounded-xl p-4 w-full mt-2">
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Basic Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>About Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+
+              <a href="#" class="flex justify-between items-center border-b py-3">
+                <span>Pricing Page</span>
+                <span class="text-gray-400">→</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Theerd-col -->
+        <div>
+          <div class="text-2xl">
+            Company Pages
+          </div>
+
+          <div class="bg-white shadow-lg rounded-xl p-4 w-full mt-2">
+            <a href="#" class="flex justify-between items-center border-b py-3">
+              <span>Basic Page</span>
+              <span class="text-gray-400">→</span>
+            </a>
+
+            <a href="#" class="flex justify-between items-center border-b py-3">
+              <span>About Page</span>
+              <span class="text-gray-400">→</span>
+            </a>
+
+            <a href="#" class="flex justify-between items-center border-b py-3">
+              <span>Pricing Page</span>
+              <span class="text-gray-400">→</span>
+            </a>
+
+            <a href="#" class="flex justify-between items-center border-b py-3">
+              <span>Contact Page</span>
+              <span class="text-gray-400">→</span>
+            </a>
+
+            <a href="#" class="flex justify-between items-center border-b py-3">
+              <span>Terms Page</span>
+              <span class="text-gray-400">→</span>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header Examples -->
+    <div class=" w-full bg-blue-50  min-h-screen px-8 py-20">
+      <!-- Heading -->
+      <div class="w-full h-56  flex justify-center items-center flex-col mt-10">
+        <button class="bg-blue-100 text-blue-500 rounded-3xl px-6 py-1 text-xl">Customizable!</button>
+        <h2 class="text-4xl  mt-4 font-sans">Header Examples</h2>
+        <p class="mt-4 text-gray-600 text-xl">You will also get these Customizable header examples for creating even
+          more
+          landing pages and inner </p>
+        <span class="text-gray-600 text-xl">pages to add to your project!</span>
+      </div>
+
+      <!-- Crats -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- column 1 -->
+        <div>
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 1 - Basic</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Danny.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 4 - Graphic(Singnup)</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/download.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+        </div>
+
+        <!-- column 2 -->
+        <div>
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 2 - Basic(Singnup)</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/establish a strong online presence wordpress, shopify, ecommerce, wix website.jpg"
+                alt="" class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 5 - Inner Page</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Login Page for Budget Management landing website Login page_.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+        </div>
+
+        <!-- column 3 -->
+        <div>
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 3 - Home</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Stunning Login Screen UI Design Ideas for Your Next Project.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+
+          <div class="text-center mt-6 md:mt-8">
+            <h3 class="text-2xl mb-4">Demo 6 - Jobs</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden w-full h-[300px] ">
+              <img src="/web-img/Danny.jpg" alt=""
+                class="w-full h-full object-cover hover:scale-110 transition duration-300 overflow-hidden">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Documentation -->
+    <div class="bg-white py-20">
+
+      <!-- Heading -->
+      <div class="w-full flex justify-center items-center flex-col mt-10 px-8 text-center">
+        <h2 class="text-4xl mt-4 font-sans">Documentation</h2>
+        <p class="mt-4 text-gray-600 text-xl max-w-3xl">
+          Our professional documentation includes usage instruction and other tips
+          to help guide your development process as you build your project.
+        </p>
+      </div>
+
+      <!-- Cards -->
+      <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 px-8 py-20 gap-8">
+
+        <div class="flex items-center flex-col  rounded-xl p-8 text-center shadow-sm">
+          <h1 class="text-6xl md:text-8xl text-gray-400 font-bold">70+</h1>
+          <h2 class="text-2xl font-medium mt-3">Custom/Extended Components</h2>
+          <p class="text-gray-600 mt-3">
+            We have extended and restyled Bootstrap's default components to create
+            this beautifully designed UI Toolkit.
+          </p>
+        </div>
+
+        <div class="flex items-center flex-col rounded-xl p-8 text-center shadow-sm">
+          <h1 class="text-6xl md:text-8xl text-gray-400 font-bold">35+</h1>
+          <h2 class="text-2xl font-medium mt-3">Pre-built Page Examples</h2>
+          <p class="text-gray-600 mt-3">
+            We have extended and restyled Bootstrap's default components to create
+            this beautifully designed UI Toolkit.
+          </p>
+        </div>
+
+        <div class="flex items-center flex-col  rounded-xl p-8 text-center shadow-sm">
+          <h1 class="text-6xl md:text-8xl text-gray-400 font-bold">100+</h1>
+          <h2 class="text-2xl font-medium mt-3">Custom/Extended Utilities</h2>
+          <p class="text-gray-600 mt-3">
+            We have extended and restyled Bootstrap's default components to create
+            this beautifully designed UI Toolkit.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Button -->
+      <div class="text-center mt-8">
+        <button class="bg-blue-700 text-white px-6 py-3 rounded-md hover:bg-blue-600 hover:translate-y-0.5 transition">
+          View Documentation
+        </button>
+      </div>
+
+    </div>
+
+    <!-- More -->
+    <div class="bg-blue-50">
+      <div class="container mx-auto  px-6 py-20 grid grid-cols-1 sm:grid-cols-3 md:grid-cols-5 gap-20">
+
+        <!-- cols 1 -->
+        <div>
+          <h2 class="text-gray-400 text-3xl font-bold ">CodeNest</h2>
+          <p class="text-gray-400 mt-2">Design made easy</p>
+          <div class="flex">
+            <div class="w-10 h-10 ">
+              <img src="/icons/facebook-brands-solid-full (1).svg" alt="">
+            </div>
+            <div class="w-10 h-10">
+              <img src="/icons/github-brands-solid-full (1).svg" alt="">
+            </div>
+            <div class="w-10 h-10">
+              <img src="/icons/instagram-brands-solid-full (1).svg" alt="">
+            </div>
+            <div class="w-10 h-10">
+              <img src="/icons/telegram-brands-solid-full (1).svg" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- cols2 -->
+        <div>
+          <div>
+            <h2 class="text-2xl text-gray-400">PRODUCTS</h2>
+          </div>
+
+          <div class="flex flex-col mt-6 leading-8">
+            <a href="#" class="text-gray-400 hover:text-gray-800">Landing</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Pages</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Sections</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Documentation</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800"> Changelog</a>
+          </div>
+        </div>
+
+        <!-- cols3 -->
+        <div>
+          <div>
+            <h2 class="text-2xl text-gray-400">TECHNICAL</h2>
+          </div>
+
+          <div class="flex flex-col mt-6 leading-8">
+            <a href="#" class="text-gray-400 hover:text-gray-800">Documentation</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Changelog</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Theme Customizer</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">UI kit</a>
+
+          </div>
+
+        </div>
+
+        <!-- cols4 -->
+        <div>
+          <div>
+            <h2 class="text-2xl text-gray-400">INCLUDES</h2>
+          </div>
+
+          <div class="flex flex-col mt-6 leading-8">
+            <a href="#" class="text-gray-400 hover:text-gray-800">Utilities</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Components</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Layouts</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Code Samples</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Products</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Affiliates</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Updates</a>
+
+          </div>
+
+        </div>
+
+        <!-- cols5 -->
+        <div>
+          <div>
+            <h2 class="text-2xl text-gray-400">LEGAL</h2>
+          </div>
+
+          <div class="flex flex-col mt-6 leading-8 ">
+            <a href="#" class="text-gray-400 hover:text-gray-800">Privacy Policy</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">Terms and Conditions</a>
+            <a href="#" class="text-gray-400 hover:text-gray-800">License</a>
+          </div>
+
+        </div>
+
+
+
+      </div>
+
+      <!-- Footer -->
+      <div class="flex flex-row justify-between border-t border-gray-500">
+        <div class=" px-8 py-10">
+          <div class="flex flex-row ">
+            <p class="text-gray-400">Copyright </p>
+            <span><img src="/icons/copyright-regular-full.svg" alt="" class="w-8 h-8"></span>
+            <p class="text-gray-400">Your wibsite 2026</p>
+          </div>
+          <div></div>
+        </div>
+
+        <div class="px-8 py-10">
+          <p class="text-gray-400">Privacy Policy</p>
+        </div>
+      </div>
+
+    </div>
+
+
+  </div>
+</body>
+
+</html>
